@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A001 /* MindPenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001 /* MindPenApp.swift */; };
+		A002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F002 /* ContentView.swift */; };
+		A003 /* JournalEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F003 /* JournalEntry.swift */; };
+		A004 /* TherapistInsight.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004 /* TherapistInsight.swift */; };
+		A005 /* ActionItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F005 /* ActionItem.swift */; };
+		A006 /* CognitiveDistortion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F006 /* CognitiveDistortion.swift */; };
+		A007 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F007 /* CanvasView.swift */; };
+		A008 /* PaperTextureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008 /* PaperTextureView.swift */; };
+		A009 /* ToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F009 /* ToolbarView.swift */; };
+		A010 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010 /* TimelineView.swift */; };
+		A011 /* EntryThumbnail.swift in Sources */ = {isa = PBXBuildFile; fileRef = F011 /* EntryThumbnail.swift */; };
+		A012 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F012 /* SearchBarView.swift */; };
+		A013 /* TherapistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F013 /* TherapistView.swift */; };
+		A014 /* InsightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F014 /* InsightCardView.swift */; };
+		A015 /* ActionItemList.swift in Sources */ = {isa = PBXBuildFile; fileRef = F015 /* ActionItemList.swift */; };
+		A016 /* InsightsDashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F016 /* InsightsDashboard.swift */; };
+		A017 /* MoodChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F017 /* MoodChartView.swift */; };
+		A018 /* DistortionChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = F018 /* DistortionChart.swift */; };
+		A019 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F019 /* OCRService.swift */; };
+		A020 /* ClaudeAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F020 /* ClaudeAPIService.swift */; };
+		A021 /* AnalysisScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F021 /* AnalysisScheduler.swift */; };
+		A022 /* SearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F022 /* SearchService.swift */; };
+		A023 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = F023 /* Extensions.swift */; };
+		A024 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = F024 /* Constants.swift */; };
+		A025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F025 /* Assets.xcassets */; };
+		A026 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F026 /* PencilKit.framework */; };
+		A027 /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F027 /* Vision.framework */; };
+		A028 /* BackgroundTasks.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F028 /* BackgroundTasks.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F001 /* MindPenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MindPenApp.swift; sourceTree = "<group>"; };
+		F002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F003 /* JournalEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalEntry.swift; sourceTree = "<group>"; };
+		F004 /* TherapistInsight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TherapistInsight.swift; sourceTree = "<group>"; };
+		F005 /* ActionItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionItem.swift; sourceTree = "<group>"; };
+		F006 /* CognitiveDistortion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveDistortion.swift; sourceTree = "<group>"; };
+		F007 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		F008 /* PaperTextureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperTextureView.swift; sourceTree = "<group>"; };
+		F009 /* ToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolbarView.swift; sourceTree = "<group>"; };
+		F010 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		F011 /* EntryThumbnail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryThumbnail.swift; sourceTree = "<group>"; };
+		F012 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
+		F013 /* TherapistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TherapistView.swift; sourceTree = "<group>"; };
+		F014 /* InsightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightCardView.swift; sourceTree = "<group>"; };
+		F015 /* ActionItemList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionItemList.swift; sourceTree = "<group>"; };
+		F016 /* InsightsDashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsDashboard.swift; sourceTree = "<group>"; };
+		F017 /* MoodChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodChartView.swift; sourceTree = "<group>"; };
+		F018 /* DistortionChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistortionChart.swift; sourceTree = "<group>"; };
+		F019 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		F020 /* ClaudeAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeAPIService.swift; sourceTree = "<group>"; };
+		F021 /* AnalysisScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisScheduler.swift; sourceTree = "<group>"; };
+		F022 /* SearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchService.swift; sourceTree = "<group>"; };
+		F023 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		F024 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		F025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F026 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		F027 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		F028 /* BackgroundTasks.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BackgroundTasks.framework; path = System/Library/Frameworks/BackgroundTasks.framework; sourceTree = SDKROOT; };
+		FAPP /* MindPen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MindPen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BFRA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A026 /* PencilKit.framework in Frameworks */,
+				A027 /* Vision.framework in Frameworks */,
+				A028 /* BackgroundTasks.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GROOT /* MindPen */ = {
+			isa = PBXGroup;
+			children = (
+				GAPP /* App */,
+				GMOD /* Models */,
+				GVIW /* Views */,
+				GSVC /* Services */,
+				GRES /* Resources */,
+				GUTL /* Utilities */,
+				GFRM /* Frameworks */,
+				GPRD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GPRD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAPP /* MindPen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GFRM /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F026 /* PencilKit.framework */,
+				F027 /* Vision.framework */,
+				F028 /* BackgroundTasks.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		GAPP /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F001 /* MindPenApp.swift */,
+				F002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GMOD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F003 /* JournalEntry.swift */,
+				F004 /* TherapistInsight.swift */,
+				F005 /* ActionItem.swift */,
+				F006 /* CognitiveDistortion.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GVIW /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				GCAN /* Canvas */,
+				GTIM /* Timeline */,
+				GTHE /* Therapist */,
+				GINS /* Insights */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GCAN /* Canvas */ = {
+			isa = PBXGroup;
+			children = (
+				F007 /* CanvasView.swift */,
+				F008 /* PaperTextureView.swift */,
+				F009 /* ToolbarView.swift */,
+			);
+			path = Canvas;
+			sourceTree = "<group>";
+		};
+		GTIM /* Timeline */ = {
+			isa = PBXGroup;
+			children = (
+				F010 /* TimelineView.swift */,
+				F011 /* EntryThumbnail.swift */,
+				F012 /* SearchBarView.swift */,
+			);
+			path = Timeline;
+			sourceTree = "<group>";
+		};
+		GTHE /* Therapist */ = {
+			isa = PBXGroup;
+			children = (
+				F013 /* TherapistView.swift */,
+				F014 /* InsightCardView.swift */,
+				F015 /* ActionItemList.swift */,
+			);
+			path = Therapist;
+			sourceTree = "<group>";
+		};
+		GINS /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				F016 /* InsightsDashboard.swift */,
+				F017 /* MoodChartView.swift */,
+				F018 /* DistortionChart.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		GSVC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F019 /* OCRService.swift */,
+				F020 /* ClaudeAPIService.swift */,
+				F021 /* AnalysisScheduler.swift */,
+				F022 /* SearchService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GRES /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F025 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		GUTL /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				F023 /* Extensions.swift */,
+				F024 /* Constants.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TTGT /* MindPen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = XCBL /* Build configuration list for PBXNativeTarget "MindPen" */;
+			buildPhases = (
+				BSRC /* Sources */,
+				BFRA /* Frameworks */,
+				BRES /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MindPen;
+			productName = MindPen;
+			productReference = FAPP /* MindPen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TTGT = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = XCBP /* Build configuration list for PBXProject "MindPen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GROOT;
+			productRefGroup = GPRD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TTGT /* MindPen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BRES /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A025 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BSRC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A001 /* MindPenApp.swift in Sources */,
+				A002 /* ContentView.swift in Sources */,
+				A003 /* JournalEntry.swift in Sources */,
+				A004 /* TherapistInsight.swift in Sources */,
+				A005 /* ActionItem.swift in Sources */,
+				A006 /* CognitiveDistortion.swift in Sources */,
+				A007 /* CanvasView.swift in Sources */,
+				A008 /* PaperTextureView.swift in Sources */,
+				A009 /* ToolbarView.swift in Sources */,
+				A010 /* TimelineView.swift in Sources */,
+				A011 /* EntryThumbnail.swift in Sources */,
+				A012 /* SearchBarView.swift in Sources */,
+				A013 /* TherapistView.swift in Sources */,
+				A014 /* InsightCardView.swift in Sources */,
+				A015 /* ActionItemList.swift in Sources */,
+				A016 /* InsightsDashboard.swift in Sources */,
+				A017 /* MoodChartView.swift in Sources */,
+				A018 /* DistortionChart.swift in Sources */,
+				A019 /* OCRService.swift in Sources */,
+				A020 /* ClaudeAPIService.swift in Sources */,
+				A021 /* AnalysisScheduler.swift in Sources */,
+				A022 /* SearchService.swift in Sources */,
+				A023 /* Extensions.swift in Sources */,
+				A024 /* Constants.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		XCDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		XCRR /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		XCTD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MindPen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mindpen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				INFOPLIST_KEY_BGTaskSchedulerPermittedIdentifiers = "com.mindpen.weekly-analysis";
+			};
+			name = Debug;
+		};
+		XCTR /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MindPen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mindpen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+				INFOPLIST_KEY_BGTaskSchedulerPermittedIdentifiers = "com.mindpen.weekly-analysis";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		XCBP /* Build configuration list for PBXProject "MindPen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XCDD /* Debug */,
+				XCRR /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		XCBL /* Build configuration list for PBXNativeTarget "MindPen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XCTD /* Debug */,
+				XCTR /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJ /* Project object */;
+}
